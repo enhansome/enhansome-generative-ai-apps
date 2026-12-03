@@ -15,11 +15,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T06:43:13Z",
-            "open_issues": 29,
+            "last_commit": "2026-12-02T08:55:54Z",
+            "open_issues": 31,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 37256,
+            "stars": 37443,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -235,7 +235,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "zack-d-films-ai-video-generator",
-            "stars": 102,
+            "stars": 111,
             "topics": [
               "3d-animation",
               "agent-skill",
@@ -319,7 +319,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "open-claude-tag",
-            "stars": 21,
+            "stars": 22,
             "topics": [
               "ai-agent",
               "ai-memory",
@@ -361,7 +361,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "open-grok-bot",
-            "stars": 27,
+            "stars": 28,
             "topics": [
               "agent-governance",
               "ai-agent",
@@ -441,7 +441,7 @@
             "open_issues": 33,
             "owner": "Anil-matcha",
             "repo": "AI-Youtube-Shorts-Generator",
-            "stars": 6672,
+            "stars": 6682,
             "topics": [
               "2short-ai-alternative",
               "ai-clip-generator",
@@ -504,7 +504,7 @@
             "open_issues": 8,
             "owner": "SamurAIGPT",
             "repo": "llm-wiki-agent",
-            "stars": 3741,
+            "stars": 3747,
             "topics": [
               "ai-agent",
               "ai-tools",
@@ -548,11 +548,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T06:43:13Z",
-            "open_issues": 29,
+            "last_commit": "2026-12-02T08:55:54Z",
+            "open_issues": 31,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 37256,
+            "stars": 37443,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -636,7 +636,7 @@
             "open_issues": 4,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Design-Agent",
-            "stars": 496,
+            "stars": 499,
             "topics": [
               "ai-agent",
               "ai-creative-agent",
@@ -801,7 +801,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-08-02T09:38:01Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "pixelrelay",
             "stars": 20,
@@ -852,7 +852,7 @@
             "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "nano-banana-generator",
-            "stars": 44,
+            "stars": 45,
             "topics": [
               "ai-art-generator",
               "ai-image-generator",
@@ -1020,7 +1020,7 @@
             "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "old-photo-restore",
-            "stars": 16,
+            "stars": 17,
             "topics": [
               "ai-colorization",
               "ai-image-generator",
@@ -1152,7 +1152,7 @@
             "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "veo4-video-generator",
-            "stars": 32,
+            "stars": 33,
             "topics": [
               "ai-saas",
               "ai-video",
@@ -1236,7 +1236,7 @@
             "open_issues": 33,
             "owner": "Anil-matcha",
             "repo": "AI-Youtube-Shorts-Generator",
-            "stars": 6672,
+            "stars": 6682,
             "topics": [
               "2short-ai-alternative",
               "ai-clip-generator",
@@ -1320,7 +1320,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 602,
+            "stars": 603,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -1404,7 +1404,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "Open-AI-UGC",
-            "stars": 463,
+            "stars": 465,
             "topics": [
               "ai-actors",
               "ai-marketing",
@@ -1446,7 +1446,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "vox-ai-motion-graphics-generator",
-            "stars": 394,
+            "stars": 396,
             "topics": [
               "agent-skill",
               "ai-motion-graphics",
@@ -1486,7 +1486,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "zack-d-films-ai-video-generator",
-            "stars": 102,
+            "stars": 111,
             "topics": [
               "3d-animation",
               "agent-skill",
@@ -1570,7 +1570,7 @@
             "open_issues": 2,
             "owner": "SamurAIGPT",
             "repo": "AI-Faceless-Video-Generator",
-            "stars": 554,
+            "stars": 553,
             "topics": [
               "ai-video-generator",
               "artificial-intelligence",
@@ -1642,7 +1642,7 @@
             "open_issues": 1,
             "owner": "SamurAIGPT",
             "repo": "AI-Influencer-Generator",
-            "stars": 352,
+            "stars": 353,
             "topics": [
               "ai-api",
               "ai-influencer",
@@ -1816,7 +1816,7 @@
             "open_issues": 0,
             "owner": "SamurAIGPT",
             "repo": "ai-hair-style-simulator",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "ai-beauty",
               "ai-hair-stylist",
@@ -2743,7 +2743,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "open-larryloop",
-            "stars": 14,
+            "stars": 15,
             "topics": [
               "ai-image-generation",
               "carousel",
@@ -2997,7 +2997,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "open-claude-tag",
-            "stars": 21,
+            "stars": 22,
             "topics": [
               "ai-agent",
               "ai-memory",
@@ -3039,7 +3039,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "open-grok-bot",
-            "stars": 27,
+            "stars": 28,
             "topics": [
               "agent-governance",
               "ai-agent",
@@ -3081,7 +3081,7 @@
             "open_issues": 8,
             "owner": "SamurAIGPT",
             "repo": "llm-wiki-agent",
-            "stars": 3741,
+            "stars": 3747,
             "topics": [
               "ai-agent",
               "ai-tools",
@@ -3202,7 +3202,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:02:58.477Z",
+    "last_updated": "2026-12-03T00:16:37.220Z",
     "original_repository_info": {
       "archived": false,
       "description": "50+ open-source generative AI apps you can clone, deploy, and monetize — image generators, video tools, virtual try-ons, AI SaaS templates, and platform integrations. One-click Vercel deploy on every template.",
@@ -3214,7 +3214,7 @@
       "open_issues": 10,
       "owner": "Anil-matcha",
       "repo": "awesome-generative-ai-apps",
-      "stars": 851,
+      "stars": 853,
       "topics": [
         "ai-apps",
         "ai-image-generator",
